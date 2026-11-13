@@ -36,5 +36,8 @@ build/
 clinic.db
 *.db
 *.sqlite
+*.db-wal
+*.db-shm
+*.log
 
 
